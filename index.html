@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>El Santo Trago - Licores y Combos Premium</title>
+  <meta name="description" content="El Santo Trago: Tu tienda premium de bebidas alcohólicas. Combos de Skyy, Red Label, Fernet y más. Envíos en Neuquén, Cipolletti y Plottier." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 300: '#fcd34d', 400: '#fbbf24',
+              500: '#f59e0b', 600: '#d97706', 700: '#b45309', 800: '#92400e', 900: '#78350f', 950: '#451a03',
+            },
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .img-placeholder {
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #262626 0%, #171717 100%);
+      color: #a3a3a3; font-size: 3rem; font-weight: bold;
+      overflow: hidden;
+    }
+    .img-card {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans">
+  <!-- Barra de info -->
+  <div class="bg-gradient-to-r from-brand-700 to-brand-500 text-white text-sm border-b border-brand-800">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+      <p class="opacity-95 font-medium">✨ ¡Promo Hielo de regalo en combos seleccionados! Neuquén, Cipo y Plottier.</p>
+      <a class="inline-flex items-center gap-2 hover:text-brand-100 transition" target="_blank" href="https://wa.me/5492996316942?text=Hola%20El%20Santo%20Trago!%20Quiero%20consultar%20precios.">
+        <span class="font-bold">WhatsApp Pedidos: 2996316942</span> <span class="text-white/80">→</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 backdrop-blur-md supports-[backdrop-filter]:bg-neutral-900/80 border-b border-neutral-800">
+    <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-600 text-neutral-950 font-extrabold text-xl shadow-lg group-hover:from-brand-400 group-hover:to-brand-500 transition">ST</span>
+        <span class="font-bold text-2xl tracking-tighter text-white">El Santo <span class="text-brand-500">Trago</span></span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-neutral-300">
+        <a href="#combos" class="hover:text-brand-400 transition">Combos</a>
+        <a href="#productos" class="hover:text-brand-400 transition">Catálogo</a>
+        <a href="#faq" class="hover:text-brand-400 transition">Preguntas</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a class="inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-neutral-950 font-bold shadow-md transition transform hover:scale-105"
+           target="_blank" href="https://wa.me/5492996316942?text=Hola%20El%20Santo%20Trago!%20Quiero%20hacer%20un%20pedido.">
+          Consultar Stock 📲
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-neutral-800">
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiM5QzRDMEUiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTAgMGg0MHY0MEgwVjB6bTIwIDIwaDIwdjIwSDIWMjB6TTAgMjBoMjB2MjBIMFYyMHoyMCAwaDIwdjIwSDIwVjB6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-30"></div>
+    <div class="relative max-w-7xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tighter leading-tight text-white uppercase italic">
+          Tu Previa <span class="text-brand-500">al día.</span>
+        </h1>
+        <p class="mt-6 text-xl text-neutral-300 max-w-lg leading-relaxed">
+          Armamos los mejores combos de Neuquén. Whisky, Vodka, Fernet y Gin con los mejores mixers. ¡Escribinos y te lo llevamos!
+        </p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a class="inline-flex items-center px-6 py-3.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-neutral-950 font-bold shadow-lg transition transform hover:-translate-y-1"
+             target="_blank" href="https://wa.me/5492996316942?text=Hola%20El%20Santo%20Trago!%20Me%20interesa%20un%20combo.">
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hidden md:flex justify-center">
+        <img src="assets/imagenes/9d78f316-cd8b-4fdd-afa1-bdcddb4d841d.jpg" alt="Logo El Santo Trago" class="w-full h-full object-contain p-4">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grilla de Productos y Combos -->
+  <main id="productos" class="max-w-7xl mx-auto px-4 py-12">
+    <div class="flex flex-col md:flex-row md:items-center justify-between mb-10 gap-4">
+        <h2 class="text-3xl font-black text-white uppercase tracking-widest border-l-4 border-brand-500 pl-4">Combos Destacados</h2>
+        <div class="flex gap-2">
+            <input id="searchInput" class="px-4 py-2 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:ring-2 focus:ring-brand-500 outline-none" placeholder="Buscar combo...">
+        </div>
+    </div>
+
+    <section id="grid" class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Los productos se cargan via JS -->
+    </section>
+
+    <div id="emptyState" class="hidden text-center py-20 text-neutral-500 font-medium italic">
+        No se encontraron productos con ese nombre.
+    </div>
+  </main>
+
+  <footer class="border-t border-neutral-800 bg-neutral-950 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h4 class="font-bold text-xl text-white">El Santo <span class="text-brand-500">Trago</span></h4>
+      <p class="text-neutral-500 mt-2 text-sm">Neuquén - Cipolletti - Plottier</p>
+      <p class="text-brand-400 font-bold mt-4">WhatsApp: 299 6316942</p>
+      <div class="mt-6 text-xs text-neutral-700">© 2024 El Santo Trago. Beber con moderación. Prohibida la venta a menores de 18 años.</div>
+    </div>
+  </footer>
+
+  <!-- Catálogo Actualizado -->
+  <script id="PRODUCTS_JSON" type="application/json">
+  [
+    {
+      "id": "combo-1",
+      "name": "Combo Skyy Cosmic",
+      "category": "vodka",
+      "price": 0,
+      "image": "assets/imagenes/312df9d3-e853-44a8-90de-fbaab9415e72.jpg",
+      "emoji": "🌀",
+      "description": "1 Skyy Cosmic + 3 Speed (Lata). ¡Listo para mezclar!",
+      "featured": true,
+      "consult": true
+    },
+    {
+      "id": "combo-2",
+      "name": "Combo Red Label",
+      "category": "whisky",
+      "price": 0,
+      "emoji": "🥃",
+      "image": "",
+      "description": "1 Botella Johnnie Walker Red Label + 3 Red Bull. El combo de los que saben.",
+      "featured": true,
+      "consult": true
+    },
+    {
+      "id": "combo-3",
+      "name": "Combo Branca XL",
+      "category": "fernet",
+      "price": 0,
+      "emoji": "🦅",
+      "image": "",
+      "description": "Fernet Branca 750ml + Coca Cola 3Lt + Bolsa de Hielo. El kit completo.",
+      "featured": true,
+      "consult": true
+    },
+    {
+      "id": "combo-4",
+      "name": "Pack de Coronas 6",
+      "category": "Cerveza",
+      "price": 0,
+      "image": "assets/imagenes/80877ca1-ebf4-4168-8937-d75cd2b4aeee.jpg",
+      "emoji": "🍺",
+      "description": "Pack de 6 Coronas. El kit completo.",
+      "featured": true,
+      "consult": true
+    },
+    {
+      "id": "drk-004",
+      "name": "Fernet Branca 750ml",
+      "category": "fernet",
+      "price": 18500,
+      "emoji": "🍾",
+      "image": "",
+      "description": "Solo la botella. El clásico de siempre.",
+      "featured": false,
+      "consult": false
+    },
+    {
+      "id": "drk-005",
+      "name": "Gin Bombay Sapphire",
+      "category": "gin",
+      "price": 31000,
+      "emoji": "💎",
+      "image": "",
+      "description": "Botella de Gin premium para tus Gintonics.",
+      "featured": false,
+      "consult": false
+    }
+  ]
+  </script>
+
+  <script>
+    const grid = document.getElementById('grid');
+    const emptyState = document.getElementById('emptyState');
+    const searchInput = document.getElementById('searchInput');
+    let PRODUCTS = [];
+
+    function readProducts() {
+      PRODUCTS = JSON.parse(document.getElementById('PRODUCTS_JSON').textContent);
+    }
+
+    function formatPrice(value) {
+      return new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS' }).format(value);
+    }
+
+    function createCard(p) {
+      const msg = encodeURIComponent(`Hola El Santo Trago! Quiero consultar el precio y stock de: ${p.name}`);
+      const waLink = `https://wa.me/5492996316942?text=${msg}`;
+      
+      const priceDisplay = p.consult ? 
+        `<span class="text-brand-400 text-xl font-bold uppercase tracking-tighter italic">Consultar Precio</span>` : 
+        `<span class="text-white text-2xl font-black">${formatPrice(p.price)}</span>`;
+
+      // Lógica para mostrar imagen o emoji como fallback
+      const displayMedia = (p.image && p.image !== "") 
+        ? `<img src="${p.image}" alt="${p.name}" class="img-card" onerror="this.parentElement.innerHTML='${p.emoji}'">`
+        : p.emoji;
+
+      return `
+        <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden hover:border-brand-500/50 transition-all duration-300 group">
+          <div class="h-56 img-placeholder text-6xl select-none bg-neutral-800">
+            ${displayMedia}
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="text-xl font-bold text-white uppercase italic group-hover:text-brand-500 transition-colors">${p.name}</h3>
+                <span class="text-[10px] bg-brand-500 text-black px-2 py-0.5 rounded font-bold uppercase">${p.category}</span>
+            </div>
+            <p class="text-neutral-400 text-sm mb-6 h-10 line-clamp-2">${p.description}</p>
+            <div class="flex items-center justify-between border-t border-neutral-800 pt-4">
+               ${priceDisplay}
+               <a href="${waLink}" target="_blank" class="bg-brand-500 hover:bg-brand-400 text-black font-bold px-4 py-2 rounded-lg transition-transform active:scale-95">
+                 Pedir 📲
+               </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function render(filter = "") {
+      const filtered = PRODUCTS.filter(p => p.name.toLowerCase().includes(filter.toLowerCase()));
+      grid.innerHTML = filtered.map(createCard).join('');
+      emptyState.classList.toggle('hidden', filtered.length > 0);
+    }
+
+    searchInput.addEventListener('input', (e) => render(e.target.value));
+
+    readProducts();
+    render();
+  </script>
+</body>
+</html>
